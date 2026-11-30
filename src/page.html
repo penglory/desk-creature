@@ -6,6 +6,7 @@
   <meta name="theme-color" content="#f6f4ff">
   <meta name="description" content="用 8 道工位日常题，测测你最近像什么工位生物。">
   <title>工位生物检测站</title>
+  <link rel="icon" type="image/png" sizes="64x64" href="FAVICON_IMAGE">
   <style>/* INLINE_CSS */</style>
 </head>
 <body>
@@ -15,13 +16,11 @@
         <span class="brand-mark" aria-hidden="true"><i></i></span>
         <span>工位生物检测站<small>DESK CREATURE LAB</small></span>
       </button>
-      <button class="header-link" type="button" data-action="catalog"><span aria-hidden="true">▦</span> 全部状态</button>
     </header>
 
     <main id="app"></main>
 
     <footer class="footer">
-      <span>工位生物检测站</span>
       <span>答题记录仅保存在当前浏览器</span>
     </footer>
   </div>
@@ -29,9 +28,9 @@
   <template id="intro-template">
     <section class="hero" aria-labelledby="intro-title">
       <div class="hero-copy">
-        <div class="ready"><span aria-hidden="true"></span><span id="ready-text" role="status">检测仪已就绪</span></div>
+        <div class="ready"><span aria-hidden="true"></span><span>检测仪已就绪</span></div>
         <h1 id="intro-title" tabindex="-1">测测你的<br><em>工位生物</em></h1>
-        <p>最近一周，你在工位上是什么形态？<br>从早上开机到下班前接活，<br class="desktop-break">用 8 道题测测你现在的状态。</p>
+        <p>从开会、交接到下班收尾，<br>测测你最近一周的工位状态。</p>
         <div class="hero-actions" id="intro-actions"></div>
         <div class="hero-meta"><span>8 道题</span><span>约 1 分钟</span><span>无需登录</span></div>
       </div>
@@ -39,19 +38,7 @@
         <img src="HERO_IMAGE" width="1120" height="896" alt="紫色复古电脑正在扫描屏幕里一脸待机的吗喽">
       </div>
     </section>
-    <section class="catalog-preview" aria-labelledby="catalog-title">
-      <div class="section-title">
-        <div><h2 id="catalog-title">工位生物图鉴</h2><p>八种状态，都可能是这几天的你。</p></div>
-        <button type="button" class="text-button" data-action="catalog">看全部状态</button>
-      </div>
-      <div class="species-grid" id="species-grid"></div>
-    </section>
   </template>
-
-  <dialog id="catalog-dialog" class="dialog">
-    <div class="dialog-top"><h2 id="catalog-dialog-title">工位生物图鉴</h2><button type="button" class="close" data-action="close-catalog" aria-label="关闭图鉴">×</button></div>
-    <div id="catalog-content"></div>
-  </dialog>
 
   <dialog id="share-dialog" class="dialog share-dialog" aria-labelledby="share-title">
     <div class="dialog-top"><h2 id="share-title">发给我的同事</h2><button type="button" class="close" data-action="close-share" aria-label="关闭分享卡">×</button></div>
